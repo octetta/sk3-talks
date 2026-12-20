@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sk3 Presentations &amp; Talks Archive</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="osko.png">
+  <style>
+    body {
+      margin: 0;
+      padding: 32px 20px;
+      background: #090d16;
+      color: #e5e7eb;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 780px; margin: 0 auto; }
+    h1 { display: flex; align-items: center; gap: 12px; font-size: 1.7rem; margin: 0 0 8px; }
+    h1 img { width: 34px; height: 34px; border-radius: 6px; }
+    h2 { font-size: 1.1rem; margin: 28px 0 10px; color: #34d399; border-bottom: 1px solid #263244; padding-bottom: 4px; }
+    p { color: #94a3b8; }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    li a {
+      display: block;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid #263244;
+      background: #111827;
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    li a:hover { border-color: #34d399; color: #34d399; }
+    li span { display: block; font-weight: 400; font-size: 0.85rem; color: #94a3b8; }
+    .top-links { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 22px; }
+    .top-links a {
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid #34d399;
+      color: #34d399;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .top-links a:hover { background: #34d399; color: #031510; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><img src="osko.png" alt="Osko"> sk3 Talks &amp; Presentations</h1>
+    <p>Archived interactive conference decks, speaker cues, and historical demos for <strong>sk3</strong> &amp; <strong>Skode</strong>, hosted with a pinned WASM runtime so past talks stay playable.</p>
+    <div class="top-links">
+      <a href="https://octetta.github.io/skred-web/">Open sk3 Web Studio &rarr;</a>
+      <a href="https://octetta.github.io/skred-web/learn.html">Interactive Tutorial &rarr;</a>
+      <a href="https://github.com/octetta/sk3">sk3 on GitHub &rarr;</a>
+    </div>
+
+    <h2>Code BEAM</h2>
+    <ul>
+      <li><a href="codebeam.html">Code BEAM Slide Deck<span>Interactive Reveal.js presentation with live DSP audio coding</span></a></li>
+      <li><a href="cues.html">Mobile Speaker Cues<span>One-handed teleprompter with timer and navigation dock</span></a></li>
+      <li><a href="print-cues.html">Printable Cue Sheet<span>Offline 12-card cheat sheet and speaker notes</span></a></li>
+    </ul>
+
+    <h2>ADC Tokyo &amp; Beeps and Ports</h2>
+    <ul>
+      <li><a href="tokyo-adc-stage.html">Tokyo ADC Stage Deck<span>Interactive stage presentation with live WebAssembly audio</span></a></li>
+      <li><a href="tokyo-adc-notes.html">Tokyo ADC Speaker Notes<span>Companion notes for the Tokyo ADC talk</span></a></li>
+      <li><a href="adc-reveal-slides.html">ADC Reveal.js Slides<span>Alternate Reveal.js slide deck</span></a></li>
+      <li><a href="beeps_and_ports_presentation.html">Beeps &amp; Ports Presentation<span>Early presentation deck</span></a></li>
+      <li><a href="reveal_js_wasm_integration.html">Reveal.js WASM Integration Demo<span>AudioWorklet / WASM slide integration showcase</span></a></li>
+    </ul>
+
+    <h2>Historical Prototypes &amp; Archived References</h2>
+    <ul>
+      <li><a href="show-hn-1.html">Show HN Demo Page<span>Early showcase prototype</span></a></li>
+      <li><a href="safe.html">Safe / Classic REPL Snapshot<span>Archived fallback REPL snapshot</span></a></li>
+      <li><a href="skode_reference.html">Archived Skode Reference (Static HTML)<span>Historical reference snapshot (see sk3/reference/REFERENCE.md for latest)</span></a></li>
+      <li><a href="waveforms.html">Archived Waveforms Sheet<span>Historical waveform gallery</span></a></li>
+    </ul>
+  </main>
+</body>
+</html>
